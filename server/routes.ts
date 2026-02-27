@@ -26,7 +26,7 @@ export async function registerRoutes(
       if (!existing) {
         const pw = await hashPassword("password");
         const b = await storage.createBusiness({
-          name: "Cafe Example",
+          name: "Perkly Cafe",
           email: "admin@example.com",
           passwordHash: pw,
           visitsRequired: 10,
@@ -36,7 +36,7 @@ export async function registerRoutes(
         const c = await storage.createCustomer({
           id: generateCustomerId(),
           businessId: b.id,
-          name: "Alice Smith",
+          name: "Alice Smith (Sample Customer)",
           phone: "555-0100",
           birthday: "1990-01-01"
         });

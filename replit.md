@@ -1,4 +1,6 @@
-# Digital Loyalty System
+# Perkly - Digital Loyalty System
+
+Developed by **Boss Booth SA**.
 
 A multi-tenant, mobile-first SaaS Digital Loyalty System for small businesses (coffee shops, salons, cafes). Merchants manage loyalty programs; customers earn rewards through repeat visits tracked via QR codes.
 

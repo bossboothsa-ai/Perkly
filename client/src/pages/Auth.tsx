@@ -51,7 +51,7 @@ export function AuthPage() {
         </div>
 
         <h1 className="text-3xl font-display font-bold text-center mb-2 text-foreground">
-          {isLogin ? "Welcome back" : "Create your shop"}
+          {isLogin ? "Welcome to Perkly" : "Join Perkly"}
         </h1>
         <p className="text-center text-muted-foreground mb-8">
           {isLogin ? "Log in to manage your loyalty program" : "Start rewarding your best customers"}

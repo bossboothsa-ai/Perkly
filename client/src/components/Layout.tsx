@@ -46,7 +46,7 @@ export function MerchantLayout({ children, title }: LayoutProps) {
           <div className="w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-primary-foreground shadow-lg shadow-primary/20">
             <Coffee className="w-6 h-6" />
           </div>
-          <h2 className="font-display font-bold text-xl tracking-tight">LoyaltyApp</h2>
+          <h2 className="font-display font-bold text-xl tracking-tight">Perkly</h2>
         </div>
         
         <div className="flex flex-col gap-2">
