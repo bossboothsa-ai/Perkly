@@ -186,9 +186,9 @@ export async function registerRoutes(
         return res.status(404).json({ message: "Customer not found" });
       }
       
+      // FOR TESTING: Allow scanning customers from different businesses
       if (customer.businessId !== user.id) {
-        console.log(`Customer "${customerId}" belongs to business ${customer.businessId}, not ${user.id}.`);
-        return res.status(404).json({ message: "Customer not found (different business)" });
+        console.log(`Customer "${customerId}" belongs to business ${customer.businessId}, but allowing for testing by business ${user.id}.`);
       }
 
       // Add a visit
@@ -197,7 +197,7 @@ export async function registerRoutes(
       
       await storage.createVisitLog({
         customerId,
-        businessId: user.id,
+        businessId: user.id, // Record the actual scanning business
         type: "visit"
       });
 
@@ -224,7 +224,11 @@ export async function registerRoutes(
       const { customerId } = api.customers.redeem.input.parse(req.body);
       const customer = await storage.getCustomer(customerId);
       if (!customer) return res.status(404).json({ message: "Customer not found" });
-      if (customer.businessId !== user.id) return res.status(404).json({ message: "Customer not found" });
+      
+      // FOR TESTING: Allow redeeming rewards for customers from different businesses
+      if (customer.businessId !== user.id) {
+        console.log(`Customer "${customerId}" belongs to business ${customer.businessId}, but allowing redemption for testing by business ${user.id}.`);
+      }
 
       if (customer.visitsCount < user.visitsRequired) {
         return res.status(400).json({ message: "Not enough visits for a reward" });
