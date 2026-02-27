@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Manrope:wght@300..800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-sans: 'Manrope', sans-serif;
+    --font-display: 'Fraunces', serif;
+
+    /* Coffee Shop Palette: Warm Cream Background, Deep Espresso Text, Vibrant Amber Primary */
+    --background: 40 33% 98%; 
+    --foreground: 24 15% 12%; 
+    
+    --card: 0 0% 100%;
+    --card-foreground: 24 15% 12%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 24 15% 12%;
+    
+    --primary: 28 90% 45%; /* Vibrant Amber / Burnt Orange */
+    --primary-foreground: 40 33% 98%;
+    
+    --secondary: 35 25% 92%;
+    --secondary-foreground: 24 15% 12%;
+    
+    --muted: 35 25% 92%;
+    --muted-foreground: 24 10% 45%;
+    
+    --accent: 28 90% 45%;
+    --accent-foreground: 40 33% 98%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 40 33% 98%;
+
+    --border: 35 20% 85%;
+    --input: 35 20% 85%;
+    --ring: 28 90% 45%;
+
+    --radius: 1rem;
+  }
+
+  .dark {
+    /* Deep Espresso Background for Dark Mode */
+    --background: 24 15% 12%;
+    --foreground: 40 33% 98%;
+    
+    --card: 24 12% 16%;
+    --card-foreground: 40 33% 98%;
+    
+    --popover: 24 12% 16%;
+    --popover-foreground: 40 33% 98%;
+    
+    --primary: 28 90% 55%;
+    --primary-foreground: 24 15% 12%;
+    
+    --secondary: 24 12% 20%;
+    --secondary-foreground: 40 33% 98%;
+    
+    --muted: 24 12% 20%;
+    --muted-foreground: 35 20% 70%;
+    
+    --accent: 28 90% 55%;
+    --accent-foreground: 24 15% 12%;
+    
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 40 33% 98%;
+    
+    --border: 24 12% 24%;
+    --input: 24 12% 24%;
+    --ring: 28 90% 55%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-primary/20 selection:text-primary;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    @apply tracking-tight;
+  }
+}
+
+@layer utilities {
+  .stamp-slot {
+    @apply w-12 h-12 rounded-full border-2 border-primary/20 flex items-center justify-center relative overflow-hidden bg-background shadow-inner transition-all duration-300;
+  }
+  .stamp-filled {
+    @apply border-primary bg-primary/10 text-primary scale-110 shadow-md;
+  }
+  .glass-panel {
+    @apply bg-background/80 backdrop-blur-xl border border-white/20 shadow-[0_8px_32px_rgba(0,0,0,0.05)];
+  }
+}

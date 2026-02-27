@@ -1,0 +1,7 @@
+0000000000000000000000000000000000000000 60b4c588c5ea49e10484e450458ef85b79be4785 yollandarn <50252416-yollandarn@users.noreply.replit.com> 1772106238 +0000	commit (initial): Initial commit
+60b4c588c5ea49e10484e450458ef85b79be4785 59dbed14131a49704eb7baca747132aadb5cf038 yollandarn <50252416-yollandarn@users.noreply.replit.com> 1772106252 +0000	commit: Extracted stack files
+59dbed14131a49704eb7baca747132aadb5cf038 dfd4e4e5027af9eb1fe3a7a46d8ef9b49a141813 yollandarn <50252416-yollandarn@users.noreply.replit.com> 1772106617 +0000	commit: Implement core features for a loyalty system with user authentication and data management
+dfd4e4e5027af9eb1fe3a7a46d8ef9b49a141813 e85da867dfc2cd14c88e0211cbfa08a6f20c84ee yollandarn <50252416-yollandarn@users.noreply.replit.com> 1772107851 +0000	commit: Fix scanning errors by updating QR scanner integration
+e85da867dfc2cd14c88e0211cbfa08a6f20c84ee 6bd392e076052a3d4f7a67b06e0d14b52a60a088 yollandarn <50252416-yollandarn@users.noreply.replit.com> 1772184249 +0000	commit: Fix QR code scanning and improve login authentication
+6bd392e076052a3d4f7a67b06e0d14b52a60a088 cdb47f03cf90c3632b704090f085ba0d54e32be5 yollandarn <50252416-yollandarn@users.noreply.replit.com> 1772184401 +0000	commit: Enhance mobile experience and improve scanner functionality
+cdb47f03cf90c3632b704090f085ba0d54e32be5 944b847c1daa23513ce05adbfb33f66efd8b0192 yollandarn <50252416-yollandarn@users.noreply.replit.com> 1772184849 +0000	commit: Improve customer scanning by adding more specific error messages
