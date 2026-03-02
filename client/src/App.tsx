@@ -28,7 +28,7 @@ function ProtectedRoute({ component: Component }: { component: React.ComponentTy
   }
   
   if (!user) {
-    return <Redirect to="/login" />;
+    return <Redirect to="/staff" />;
   }
   
   return <Component />;
@@ -38,8 +38,16 @@ function Router() {
   return (
     <Switch>
       {/* Public Endpoints */}
-      <Route path="/" component={() => <Redirect to="/login" />} />
-      <Route path="/login" component={AuthPage} />
+      <Route path="/" component={() => <Redirect to="/staff" />} />
+      <Route path="/staff" component={AuthPage} />
+      <Route path="/customer" component={() => (
+        <div className="min-h-screen flex items-center justify-center bg-background p-4">
+          <div className="text-center">
+            <h1 className="text-2xl font-bold mb-4">Welcome to Perkly</h1>
+            <p className="text-muted-foreground">Please use a join link from a merchant to get started.</p>
+          </div>
+        </div>
+      )} />
       <Route path="/join/:businessId" component={JoinPage} />
       <Route path="/card/:customerId" component={CardPage} />
       
